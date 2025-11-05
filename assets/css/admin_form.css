@@ -1,0 +1,148 @@
+/* Styling Khusus untuk Form Artikel Administrator (Satu Langkah) */
+
+/* Warna Kustom Berdasarkan Style Global */
+.btn-custom-blue {
+    background-color: #6D94C5; /* Warna yang sering digunakan di nav link aktif */
+    border-color: #6D94C5;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-custom-blue:hover {
+    background-color: #5D7EB2; /* Sedikit lebih gelap saat hover */
+    border-color: #5D7EB2;
+    color: white;
+}
+
+.btn-success-custom {
+    background-color: #5cb85c; /* Hijau standar Bootstrap */
+    border-color: #5cb85c;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-success-custom:hover {
+    background-color: #4cae4c;
+    border-color: #4cae4c;
+}
+
+
+/* Styling untuk Header Form */
+.btn-header-nonactive {
+    pointer-events: none; /* Nonaktifkan klik */
+    background-color: #5D7EB2; /* Warna biru primer */
+    border-color: #5D7EB2;
+    color: white;
+    font-weight: 600;
+}
+
+/* Styling untuk Input/Placeholder */
+.placeholder-box {
+    min-height: 20px; /* Tinggi minimum untuk area input */
+    background-color: #f8f9fa; /* Warna abu-abu muda */
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+/* Penyesuaian Form Control di dalam Placeholder Box */
+.placeholder-box .form-control,
+.placeholder-box .form-select {
+    border: 1px solid #ddd;
+    box-shadow: none;
+    background-color: white; /* Putih di dalam box */
+    padding: 10px 15px;
+}
+
+/* Perbaikan: Memaksa teks di textarea rata kiri */
+#isi_konten {
+    text-align: left !important; 
+}
+
+/* Tombol kembali bulat */
+.btn-back-circle {
+    width: 40px; 
+    height: 40px; 
+    display: inline-flex; 
+    align-items: center; 
+    justify-content: center;
+    padding: 0;
+}
+
+/* ======================================= */
+/* === PENGATURAN TINGGI KOLOM SAMA (EQUAL HEIGHT) === */
+/* Terapkan Flexbox pada elemen row */
+.row.g-5 {
+    display: flex; 
+    flex-wrap: wrap; 
+    align-items: stretch; /* PENTING: Untuk menyamakan tinggi item anak */
+}
+
+/* Pastikan elemen kolom (col-md-6) bertindak sebagai Flex container vertikal */
+.row.g-5 > .col-md-6 {
+    display: flex;
+    flex-direction: column;
+}
+/* ======================================= */
+
+
+/* === Area Upload Foto & Overlay (Untuk memenuhi permintaan transparan di depan foto) === */
+.upload-area {
+    position: relative;
+    min-height: 200px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #ccc; 
+    border-radius: 10px;
+    overflow: hidden; 
+    flex-grow: 1; /* PENTING: Agar mengisi tinggi penuh dari col-md-6 */
+    padding: 1rem; /* Tambahkan padding di sini */
+}
+
+.upload-area.has-image {
+    border: none; 
+    padding: 0; /* Hapus padding jika sudah ada gambar, agar gambar bisa full */
+}
+
+.upload-area .overlay-upload-btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4); /* Warna transparan */
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0; /* Sembunyikan secara default */
+    transition: opacity 0.3s ease;
+    border-radius: 10px;
+}
+
+.upload-area:hover .overlay-upload-btn,
+.upload-area.has-image .overlay-upload-btn {
+    opacity: 1; /* Tampilkan saat hover atau sudah ada gambar */
+}
+
+.upload-area .overlay-upload-btn:hover {
+    background-color: rgba(0, 0, 0, 0.6); /* Sedikit lebih gelap saat hover */
+}
+
+.upload-area .preview-image {
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: contain; 
+    display: block;
+}
+
+.upload-area .placeholder-text {
+    color: #888;
+    font-size: 0.9rem;
+    text-align: center;
+}

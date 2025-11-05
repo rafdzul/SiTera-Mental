@@ -1,0 +1,212 @@
+/* --- 1. FONT DAN WARNA UTAMA --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  /* Palet warna utama */
+  --primary-blue: #5D9CEC;
+  --text-color-description: #6c757d;
+  --border-radius-custom: 0.5rem;
+}
+
+/* --- 2. GAYA DASAR BODY --- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* --- 3. AREA LOGIN & REGISTER --- */
+
+/* Kontainer utama form login */
+.login-form {
+  max-width: 450px;
+  width: 100%;
+  padding: 30px 20px;
+  background-color: transparent;
+  box-shadow: none;
+  /* TAMBAH: Ini adalah kunci untuk centering vertikal yang aman dan memungkinkan scroll */
+  margin-top: auto;
+  margin-bottom: auto;
+  /* Beri sedikit padding vertikal pada body agar tidak terlalu mepet saat discroll */
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Judul utama (Login/Register) */
+.login-form h1.text-primary-blue {
+  font-size: 3rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+/* Deskripsi di bawah judul */
+.login-form p.text-secondary-light {
+  font-size: 1.1rem;
+  color: var(--text-color-description);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* --- 4. INPUT FORM --- */
+.form-control {
+  border-radius: var(--border-radius-custom);
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  box-shadow: none;
+  max-width: 100%;
+}
+
+/* --- 5. TOMBOL LOGIN/REGISTER --- */
+.btn-login-custom {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+  border-radius: var(--border-radius-custom);
+  padding: 12px 30px;
+  font-weight: 600;
+  color: #fff;
+  width: 50%;
+  min-width: 120px;
+  display: block;
+  margin: 0 auto;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-login-custom:hover {
+  background-color: #6D94C5;
+  border-color: #6D94C5;
+}
+
+/* --- 6. LINK DI BAWAH FORM --- */
+.login-form .mt-4 {
+  margin-top: 30px !important;
+  text-align: center;
+}
+
+.login-form .text-primary-blue-link {
+  color: var(--primary-blue) !important;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-form .text-primary-blue-link:hover {
+  text-decoration: underline;
+}
+
+/* PENGATURAN NAVBAR */
+.navbar {
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+}
+
+.navbar-nav .nav-link {
+  color: #2b3a4e;
+  font-weight: 500;
+  font-size: 0.8rem;
+  padding: 0.8rem 0.5rem !important;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #6D94C5 !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #6D94C5 !important;
+  border-bottom-color: #6D94C5;
+  font-weight: 700
+}
+
+.navbar .nav-link.text-danger {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.navbar .nav-link.text-danger:hover {
+  color: #b02a37 !important;
+}
+
+/* Ikon logout */
+.fa-sign-out-alt {
+  font-size: 1rem;
+}
+
+/* ===== FILTER BUTTON STYLE ===== */
+.filter-btn:hover {
+  background-color: #6D94C5;
+  color: white;
+  /* Teks harus putih agar terbaca */
+  border-color: #6D94C5;
+}
+
+.filter-btn {
+  background-color: #e9ecef;
+  color: #2b3a4e;
+  border-color: #e9ecef;
+  transition: all 0.2s;
+}
+
+.filter-btn.active {
+  background-color: #6D94C5 !important;
+  color: white !important;
+  border-color: #6D94C5 !important;
+}
+
+/* ===== FAVORITE BUTTON STYLE ===== */
+.toggle-favorit {
+  background: rgba(255, 0, 0, 0.75);
+  border: none;
+  backdrop-filter: blur(4px);
+  transition: transform 0.2s ease-out, opacity 0.2s;
+}
+
+.toggle-favorit:hover {
+  transform: scale(1.15);
+  opacity: 1;
+}
+
+/* ===== FAVORIT ICON ===== */
+.toggle-favorit i {
+  font-size: 1.2rem;
+}
+
+/* ===== CARD STYLE ===== */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 196px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Judul artikel efek hover */
+.card-title a:hover {
+  color: #6D94C5;
+}
+
+/* ===== EMPTY DATA MESSAGE ===== */
+.alert-info {
+  border-left: 5px solid #6D94C5;
+}
+
+@media (max-width: 576px) {
+  .card-img-top {
+    height: 160px;
+  }
+}
